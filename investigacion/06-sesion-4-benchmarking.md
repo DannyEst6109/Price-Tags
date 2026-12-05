@@ -1,22 +1,24 @@
 # Sesión 4 · Benchmarking de empresas ESL y pricing (Guatemala e internacional)
 
-**Fecha de la sesión:** 2026-12 (sesión 4) · **Documento armado:** 2026-12-02
+**Fecha de la sesión:** 2026-12 (sesión 4) · **Documento armado:** 2026-12-02 · **Ampliado y revisado:** 2026-12-05 (Wiser, Omnia Retail, Competera; 12 empresas en total)
 **Enfoque del proyecto tras esta sesión (D7):** vender inteligencia comercial para pricing con el objetivo de innovar en la estrategia de pricing para generar más valor que los competidores actuales de la industria, empezando con clientes en Guatemala; software o ESL como puerta de entrada, todavía en debate.
 **Para qué sirve:** consulta rápida de quién hace qué en la industria, con qué cliente y cómo empezó. Es el insumo de la sesión 5: **qué problema duele más, a qué tipo de cliente en Guatemala, y si conviene entrar por hardware o por software (SaaS)**.
 
-> **Cómo leer la confianza:** **A** = lo dice la página de la empresa o un documento suyo leído el 2026-12-02 · **B** = prensa o búsqueda, no la fuente primaria · **C** = inferencia nuestra o conocimiento general sin reverificar. Las cifras de las empresas son autodeclaradas.
+> **Cómo leer la confianza:** **A** = lo dice la página de la empresa o un documento suyo (leído el 2026-12-02; Wiser, Omnia y Competera el 2026-12-05) · **B** = prensa o búsqueda, no la fuente primaria · **C** = inferencia nuestra o conocimiento general sin reverificar. Las cifras de las empresas son autodeclaradas.
 > **No leído:** la hoja de Google compartida en la sesión es privada y no se pudo abrir. Si tiene datos que no estén aquí, hay que pasarlos a mano.
 
 ---
 
-## 1. Resumen en 6 puntos
+## 1. Resumen en 8 puntos
 
 1. **En Guatemala nadie vende ESL con estrategia de precios.** SUNMI (vía su distribuidor local) vende el hardware. RGIS **no vende etiquetas**: es una empresa de inventarios y auditorías; su web publica un servicio de instalación (mano de obra), sin marca ni proyectos visibles. Ninguno ofrece software de pricing ni análisis. No son competidores directos; son **canal o socio posible**.
 2. **La industria tiene más de 3 roles.** Las 3 capas que vimos en la sesión (fabricante, mediador, pricing con IA) se abren en **8 tipos** (sección 2). La diferencia entre mediadores importa: no es lo mismo un integrador TI (SONDA) que un distribuidor de POS (Hasar) o una empresa de mano de obra en tienda (RGIS).
-3. **Todos los fabricantes empezaron con hardware y hoy venden "tienda conectada".** Vusion, Hanshow y Pricer suben hacia software, IA, retail media y analítica. El hardware se volvió la puerta de entrada, no el margen.
+3. **Los fabricantes de etiquetas revisados (Vusion, Hanshow, Pricer) empezaron con hardware y hoy venden "tienda conectada".** Vusion, Hanshow y Pricer suben hacia software, IA, retail media y analítica. El hardware se volvió la puerta de entrada, no el margen.
 4. **Price Lab empezó por el software: por el problema de los cambios de precio.** Así lo cuenta su CEO. Hoy vende solo SaaS de pricing; no vende etiquetas, pero sus casos de éxito sí incluyen etiquetas electrónicas. Nuestra sospecha (sin evidencia): las agregan en las implementaciones mediante un aliado que instala etiquetas conectadas a su plataforma. Dice operar en 11 países y su lista de clientes incluye nombres de Guatemala/Centroamérica (Grupo Distelsa, Max, Unicomer, Novex; **verificar**). Es la mejor evidencia que tenemos de que **se puede entrar por software y traer el hardware de un aliado**.
 5. **El argumento que cierra la venta no es la mano de obra.** Los casos con cifras hablan de **ventas y margen** (Price Lab: +28% margen en farmacia, +40% ventas en electrodomésticos), **exactitud góndola–caja** y **retail media**. Coincide con nuestro modelo: con salarios de Guatemala, el ahorro de horas no paga el proyecto.
 6. **Walmart ya trae Vusion a Centroamérica.** El folleto de SONDA titula el caso "Walmart de México y Centroamérica". Valida el mercado y deja a Vusion como proveedor del jugador más grande (responde en parte a Q8).
+7. **El software de pricing no es un solo producto.** Hay tres niveles: **inteligencia de mercado** (Wiser), **monitoreo + reglas** (Omnia) y **optimización con elasticidad** (Competera, Price Lab). Cada nivel pide más datos del cliente que el anterior (secciones 3.3 y 9).
+8. **Los datos del cliente limitan lo que se puede vender.** Competera pide 3 meses de transacciones para su motor de elasticidad y 24 meses para el de redes neuronales. Son requisitos de un proveedor, no una regla universal; aun así, conviene suponer que un cliente sin historial limpio empieza por monitoreo y reglas.
 
 ---
 
@@ -30,7 +32,7 @@
 | T4 | **Integrador TI regional** | Revende un fabricante y pone consultoría, integración con POS/ERP, piloto, instalación, mesa de ayuda | Proyecto + servicios gestionados recurrentes | SONDA (con Vusion), XWeb (con Huawei) | El modelo "integrador" que planteaba el PDF. Gana por relación con TI del cliente |
 | T5 | **Distribuidor de tecnología retail / POS** | Agrega ESL al catálogo de equipos que ya vende (impresoras fiscales, RFID, cartelería) | Margen de reventa + soporte | Grupo Hasar (Pricer), A. Melville GT (SUNMI, inferido) | Canal con base instalada de clientes. Socio natural para llegar al hardware |
 | T6 | **Servicios en tienda (mano de obra especializada)** | Inventarios y auditorías; puede ofrecer la mano de obra para instalar etiquetas, pero **no las vende** | Tarifa por servicio o por proyecto | RGIS Guatemala | Socio de operación. Ya hace **auditoría de exactitud de precios** (nuestra idea 1) |
-| T7 | **SaaS de pricing con IA** | Monitorea competencia, recomienda precios y promociones por SKU; puede empujar precios a ESL que instala un aliado | Suscripción SaaS (B2B, venta con demo) | Price Lab | Capa estratégica. Funciona **sin** etiquetas; las etiquetas la potencian |
+| T7 | **SaaS de pricing** (tres niveles: T7a inteligencia de mercado · T7b monitoreo + reglas · T7c optimización con elasticidad) | Recoge precios de competidores; según el nivel, reprecia con reglas o estima elasticidad con ventas del cliente | Suscripción o pago por dato | T7a Wiser · T7b Omnia · T7c Competera, Price Lab (los productos se traslapan) | Capa estratégica. Funciona **sin** etiquetas |
 | T8 | *(por mapear)* **Proveedores de POS/ERP locales y redes de retail media** | Tienen el dato de precios del cliente o venden su espacio en tienda | Licencia ERP/POS; venta de publicidad | No revisados aún | Quien tiene la integración POS decide mucho. Mapear en GT |
 
 **Lectura:** el valor se mueve hacia arriba (T7 y la parte de software de T2), y la relación con el cliente la tienen quienes ya están dentro (T4, T5, T6). El hardware puro (T1, T3) se está volviendo commodity, sobre todo con marcas chinas.
@@ -116,7 +118,7 @@ Plantilla fija: tipo · origen · cómo empezó · qué vende · proveedor de ha
 | Argumento de venta | Eficiencia, exactitud góndola–caja, disponibilidad y **nuevo ingreso de retail media** **(A)** |
 | LatAm / GT | Folleto firmado #SONDAConoSur. Presencia en GT no confirmada **(A/C)** |
 | Para nosotros | Es el modelo de integrador más parecido al que planteaba el PDF, pero con espalda de empresa grande |
-| Lección | **Empiezan vendiendo un diagnóstico**, no etiquetas. Es exactamente nuestra idea 1 (auditoría de exactitud) |
+| Lección | **Empiezan con un diagnóstico**, no con las etiquetas (no confirmado que lo cobren). Es exactamente nuestra idea 1 (auditoría de exactitud) |
 
 #### Grupo Hasar · T5 (distribuidor de Pricer)
 | Campo | Detalle |
@@ -129,7 +131,7 @@ Plantilla fija: tipo · origen · cómo empezó · qué vende · proveedor de ha
 | Para nosotros | Modelo de "distribuidor que ya está en la caja del cliente". En GT el equivalente sería un proveedor de POS o impresoras |
 | Lección | El ESL se vende mejor **colgado de una relación previa** (fiscal/POS), no como producto suelto |
 
-#### Price Lab · T7 (empezó por software)
+#### Price Lab · T7c (empezó por software)
 | Campo | Detalle |
 |---|---|
 | Origen | Perú, 2021; fundadora Vania Rivero; pre-semilla US$360 mil (iThink VC) **(B)** |
@@ -144,9 +146,63 @@ Plantilla fija: tipo · origen · cómo empezó · qué vende · proveedor de ha
 | LatAm / GT | MX, PE, BO, CL y otros. **En su lista de clientes aparecen Grupo Distelsa, Max, Unicomer y Novex, que operan en Guatemala** **(A el logo; C que sea su operación en GT, verificar)** |
 | Argumento de venta | Margen y ventas, no ahorro operativo |
 | Para nosotros | **Competidor directo si entramos por software de pricing**, sobre todo en electrónica. Es el modelo más parecido a lo que podríamos hacer: software propio + hardware de un aliado |
-| Lección | **Empezar por el problema y el software escala**: 11 países sin fabricar ni vender etiquetas. El hardware entra como complemento de la implementación, probablemente vía un aliado (V9) |
+| Lección | **Empezar por el problema, con software** (un solo caso, no prueba que siempre escale): dice operar en 11 países sin fabricar ni vender etiquetas. El hardware entra como complemento de la implementación, probablemente vía un aliado (V9) |
 
-### 3.3 Guatemala
+### 3.3 SaaS de pricing fuera de LatAm (leídos el 2026-12-05)
+
+#### Wiser · T7a (inteligencia de mercado)
+| Campo | Detalle |
+|---|---|
+| Origen | EEUU, sede en San Francisco; oficinas en Monterrey, Francia e India. Año de fundación no publicado en las páginas leídas **(A)** |
+| Cómo empezó | No publicado |
+| Qué vende | 3 productos: **Price Intelligence** (monitoreo y recomendaciones por reglas), **Market Intelligence** (para marcas: precio, promos, disponibilidad, reseñas) y **MAP Intelligence** (vigila que los revendedores respeten el precio mínimo anunciado) **(A)** |
+| Cliente | Minoristas **y marcas**: "300+" **(A)** |
+| Categorías | Ropa, electrónica, mejoras del hogar, electrodomésticos, venta en línea, cuidado personal **(A)** |
+| Datos de competidores | Extracción web propia, varias veces al día; emparejamiento de productos automático y manual **(A)** |
+| Datos del cliente | Menciona cruzar sus datos con ventas o inventario del cliente. **No dice** que use el historial de ventas para fijar precios **(A)** |
+| Optimización | Recomendaciones por reglas. **Elasticidad: no publicada** **(A)** |
+| Integraciones | API de precios, webhooks, conexión con ERP (sin nombrarlos), CSV **(A)** |
+| Modelo de cobro | No publicado. Venta con demo; ofrece una **comparación de precios gratuita** como gancho **(A)** |
+| Escala y casos | 45+ países. The Very Group: 500+ cambios de precio al día. "25% de margen" y "25% de ventas" promedio, sin cliente ni método. El sitio da cifras de productos rastreados que se contradicen **(A, autodeclarado)** |
+| LatAm / GT | Oficina en Monterrey; no nombra clientes latinoamericanos ni Guatemala **(A)** |
+| Para nosotros | Referente de monitoreo y de venta a **marcas**, no solo a tiendas |
+| Lección | Hay un segundo pagador: la **marca o distribuidor** que quiere saber a qué precio se vende su producto **(C)** |
+
+#### Omnia Retail · T7b (monitoreo + reglas)
+| Campo | Detalle |
+|---|---|
+| Origen | Países Bajos (Ámsterdam), 2012; oficina en Alemania. En 2021 compró Patagona **(A)** |
+| Qué vende | Monitoreo de competidores y precio dinámico con un **árbol de reglas sin código**, explicación de cada precio, límites de seguridad (piso, techo, margen), asistente de IA que recomienda **(A)** |
+| Cliente | Minoristas y marcas; plan **SMB** y plan **Enterprise**; "390+" clientes **(A)** |
+| Categorías | Electrónica, automotriz, bebé, moda, belleza, hogar, mascotas, deportes, farmacia, exteriores **(A)** |
+| Datos de competidores | Scraping propio, más conexiones con comparadores de precios (Google Shopping, idealo) y marketplaces; empareja por GTIN, ASIN o ID propio **(A)** |
+| Datos del cliente | Seguimiento de margen e ingresos con datos de ventas y pedidos. Guarda 30 días de historial de precios recogidos (según su página de monitoreo) **(A)** |
+| Optimización | Reglas como núcleo. Menciona elasticidad en una pregunta frecuente, **sin describir el modelo** **(A)** |
+| Integraciones | Shopify, Shopware, Plentymarkets, JTL, API. ESL: no publicado **(A)** |
+| Modelo de cobro | **Desde €399 al mes** (SMB: una tienda en línea, hasta 5 usuarios); Enterprise a la medida **(A)** |
+| Casos | Philips: −75% quejas por precios. Harman: cumplimiento de precio de 70% a 100%. Electronic Partner: +50% ventas en línea en piloto de 7 semanas (el sitio aclara que no fue solo por precio dinámico) **(A, autodeclarado)** |
+| LatAm / GT | Sin presencia publicada; sitio sin versión en español **(A)** |
+| Para nosotros | **Modelo de producto de referencia para una primera versión:** reglas explicables sin necesitar historial largo. Única de las tres con precio público |
+| Lección | La confianza se vende: **explicar por qué cambió un precio** y poner límites **(C)** |
+
+#### Competera · T7c (optimización con elasticidad)
+| Campo | Detalle |
+|---|---|
+| Origen | Oficinas en EEUU, Reino Unido y Singapur; sede no publicada; fundada en 2017 según su "about". Prensa y búsquedas le atribuyen raíces ucranianas **(A / B)** |
+| Qué vende | 1) **Competitive Data** (scraping y emparejamiento) · 2) **Pricing Platform** con motor de elasticidad (Adaptive) y de red neuronal (Contextual) · consultoría **(A)** |
+| Cliente | Medianos y grandes. Su perfil ideal: venta al consumidor, **ingresos de más de US$500 M y 10,000+ SKUs** **(A)** |
+| Categorías | Supermercado, belleza y salud, electrónica, hogar/ferretería, moda, autopartes, deportes, mascotas **(A)** |
+| Datos de competidores | Scraping propio; emparejamiento con IA y revisión humana; 95% de precisión garantizada por contrato **(A)** |
+| Datos del cliente | Ventas y surtido: **3+ meses** (Adaptive) o **24 meses** (Contextual) **(A)** |
+| Integraciones | Bases de datos (Oracle, SQL Server, PostgreSQL, MySQL, SAP HANA), API, SFTP, Snowflake; exporta a ERP/POS. ESL: no publicado **(A)** |
+| Implementación | Datos de competidores en 14 días; plataforma en hasta 60 días; **todo empieza con un piloto con indicadores acordados** **(A)** |
+| Modelo de cobro | Datos: pago por uso. Plataforma: propuesta según SKUs, mercados y canales. Sin tarifas públicas **(A)** |
+| Casos | NOVUS (supermercado, Ucrania): +6.7% ganancia, +0.3% ventas. Piloto en supermercado de Europa del Este: +7% ganancia en 8 semanas. Flaconi: −50% tiempo dedicado a precios. Cifras de precisión y de clientes varían entre páginas **(A, autodeclarado)** |
+| LatAm / GT | No publicado en las páginas leídas **(A)** |
+| Para nosotros | Muestra a dónde llegar. Su cliente ideal es mucho mayor que la mayoría de cadenas guatemaltecas **(C)** |
+| Lección | **Separar el dato del optimizador:** se puede vender primero el monitoreo y subir después **(C)** |
+
+### 3.4 Guatemala
 
 > Ninguna empresa local vende ESL **con** estrategia de precios. Lo que hay es hardware suelto (SUNMI) y servicios de inventario y auditoría (RGIS).
 
@@ -172,7 +228,7 @@ Plantilla fija: tipo · origen · cómo empezó · qué vende · proveedor de ha
 | Software de pricing | No **(A)** |
 | Categorías al alcance | Supermercados y cadenas minoristas; industria; gobierno y salud **(A)** |
 | Para nosotros | **Posible socio de operación** (mano de obra en tienda) y fuente de dato: ya mide exactitud de precios en cadenas de GT. No compite en etiquetas ni en pricing |
-| Lección | Ya existe demanda pagada de **auditoría de precios** en GT. Preguntarles cuánto cobran y a quién |
+| Lección | RGIS publica casos de **auditoría de precios**; por los títulos no sabemos si fueron en GT ni cuánto se cobró. Preguntarles cuánto cobran y a quién |
 
 ---
 
@@ -188,7 +244,10 @@ Plantilla fija: tipo · origen · cómo empezó · qué vende · proveedor de ha
 | SONDA | T4 | Chile | Servicios TI | **Vusion** | Vusion | Vía Vusion | **Sí** | **Sí** | Grande | No confirmada |
 | Grupo Hasar | T5 | Argentina | Impresoras fiscales | **Pricer** | Pricer Plaza | No | Cartelería (SIA) | No publicado | Mediano-grande | No |
 | RGIS GT | T6 | EEUU / GT | Inventarios | No vende etiquetas | No | No | No | Solo mano de obra (anunciada) | Mediano-grande | **Sí** |
-| Price Lab | T7 | Perú | **Software** | No vende; ¿aliado? (hipótesis) | Propio | **Sí (núcleo)** | No | Probablemente un aliado | Mediano-grande | **Probable (clientes con operación en GT)** |
+| Price Lab | T7c | Perú | **Software** | No vende; ¿aliado? (hipótesis) | Propio | **Sí (núcleo)** | No | Probablemente un aliado | Mediano-grande | **Probable (clientes con operación en GT)** |
+| Wiser | T7a | EEUU | No publicado | No vende | Propio | No publicado (reglas) | No | No publicado | Minoristas y marcas | No publicada |
+| Omnia Retail | T7b | Países Bajos | No publicado | No vende | Propio | Reglas + IA (elasticidad poco descrita) | No | Onboarding propio (software) | PyME en línea a grande | No publicada |
+| Competera | T7c | EEUU / Reino Unido / Singapur (oficinas) | No publicado | No vende | Propio | **Sí (elasticidad)** | No | Propio o integrador (software) | Mediano-grande y grande | No publicada |
 
 ---
 
@@ -207,8 +266,11 @@ Plantilla fija: tipo · origen · cómo empezó · qué vende · proveedor de ha
 | Grupo Hasar | ~ | ~ | ~ | — | — | — | — | — |
 | RGIS GT | ✔ | ~ | ~ | — | — | — | — | ✔ industria, salud |
 | Price Lab | ✔ | — | ✔ | ✔ | ✔ | ✔ | — | ✔ QSR, telecom, combustible |
+| Wiser | — | — | ~ cuidado personal | — | ✔ | ✔ hogar | ✔ moda | ✔ venta en línea |
+| Omnia Retail | — | — | ✔ | ✔ | ✔ | ~ hogar | ✔ | ✔ automotriz |
+| Competera | ✔ | — | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ autopartes |
 
-**Huecos que se ven:** **mascotas** y **ferretería** solo los atiende Price Lab, y desde el software, no desde la góndola. **Farmacia** aparece en casi todos como objetivo, pero con casos de éxito solo en pricing (Bolivia), no en etiquetas.
+**Lectura (corregida 2026-12-05):** mascotas y ferretería **no** están vacías: Omnia y Competera declaran mascotas; Hanshow, Competera y Wiser declaran ferretería u hogar. El hueco posible es **local**: de las que declaran esas categorías, solo Price Lab muestra indicios de clientes en Guatemala (V1). Una categoría declarada no equivale a un caso comprobado.
 
 ---
 
@@ -220,12 +282,12 @@ Plantilla fija: tipo · origen · cómo empezó · qué vende · proveedor de ha
 |---|---|---|---|---|
 | **Hardware propio (fabricante)** | Vusion, Hanshow, Pricer, SUNMI | Capital, fábrica, un cliente ancla grande (Wu Mart, Walmart) | Escalan, pero tras 10–30 años; hoy suben a software para defender margen | **No.** Fuera de nuestro alcance |
 | **Hardware de terceros + servicio (mediador)** | SONDA, Hasar, XWeb | Una relación previa con el cliente (TI, fiscal, inventarios) y un fabricante que los acepte | Venden proyectos; ingreso recurrente por mantenimiento | **Sí, como socio**, no solos: no tenemos la relación previa ni el volumen para el fabricante |
-| **Software primero, etiquetas vía aliado** | Price Lab | Resolver el problema de cambios de precio con software; etiquetas como complemento de la implementación (aliado: hipótesis) | Pasó de 7 clientes en Perú (2024) a decir 11 países y clientes en CA | **Sí, es el modelo más parecido al nuestro.** Ojo: ya estaría en GT en algunas categorías |
+| **Software primero** | Price Lab (etiquetas vía aliado: hipótesis), Omnia, Competera, Wiser (estas tres sin etiquetas publicadas) | Datos de competidores y, para optimizar, historial de ventas | Price Lab dice operar en 11 países; Omnia declara 390+ clientes | **Sí, es el modelo más parecido al nuestro.** Ojo: Price Lab ya estaría en GT en algunas categorías |
 | **SaaS / servicio primero, hardware después** | SONDA en su forma de vender (diagnóstico primero), RGIS (auditoría de precios) | Saber medir el problema del cliente | El diagnóstico arma el caso de negocio que justifica las etiquetas | **Sí.** Es nuestra idea 1 y no exige inventario ni capital |
 
 ### Lectura del consultor
-- **Nadie empezó vendiendo solo etiquetas y le fue bien como empresa pequeña.** Los que venden solo hardware son gigantes o distribuidores con clientes previos.
-- **El SaaS escala; el hardware amarra.** Price Lab creció a 11 países sin vender etiquetas. Para GT, con mano de obra barata, el hardware solo tiene sentido cuando el cliente ya vio el valor en **margen, ventas o exactitud**.
+- **Los que venden hardware que revisamos son fabricantes grandes o intermediarios con clientes previos.** No vimos una empresa pequeña que haya crecido vendiendo solo etiquetas; la muestra es chica y no prueba que sea imposible.
+- **El software exige menos capital que el hardware**, pero no es automático: necesita precios de competidores publicados en línea y datos del cliente. Para GT, con mano de obra barata, el hardware solo tiene sentido cuando el cliente ya vio el valor en **margen, ventas o exactitud**.
 - **Riesgo del lado SaaS:** Price Lab ya estaría en Guatemala en electrónica (Distelsa/Max, Unicomer) y ferretería (Novex). Entrar con "pricing con IA" genérico en esas categorías es entrar contra alguien con casos y capital.
 - **Recomendación para discutir en la sesión 5:** empezar **por el problema, con software o servicio sin hardware**, en una categoría que Price Lab no tenga cubierta en GT, y traer el hardware vía socio local (SUNMI GT para equipo; RGIS como posible mano de obra de instalación) cuando el dato lo justifique. El orden sería: diagnóstico/auditoría pagada → conector de precios o pricing → piloto ESL de 1–3 tiendas (igual que SONDA).
 
@@ -233,12 +295,14 @@ Plantilla fija: tipo · origen · cómo empezó · qué vende · proveedor de ha
 
 ## 7. Patrones de éxito (para usar en la sesión 5)
 
-1. **Se vende el resultado, no la etiqueta.** Margen (+6% a +28%), ventas (+19% a +40%), exactitud y retail media.
-2. **El primer paso es un diagnóstico.** SONDA y RGIS lo hacen; arma el caso de negocio y es cobrable.
+1. **Se vende el resultado, no la etiqueta.** Margen, ganancia, ventas, exactitud, cumplimiento de precio y tiempo ahorrado. Las cifras son autodeclaradas y miden cosas distintas: no sumarlas ni promediarlas.
+2. **Se empieza con algo acotado:** diagnóstico (SONDA), piloto con indicadores (Competera), comparación gratuita (Wiser). No tenemos confirmado que el diagnóstico se cobre.
 3. **Piloto chico y medible:** 1–3 tiendas con indicadores definidos (SONDA), o una tienda/formato pequeño (Muffato GO).
 4. **La relación previa vende el ESL:** fiscal/POS (Hasar), TI (SONDA), POS (SUNMI). RGIS tiene la relación (inventarios) pero hoy no vende etiquetas.
 5. **Retail media cambia el repago:** las marcas pagan parte de la góndola digital (Vusion, SONDA, Pricer Avenue, Hanshow).
 6. **Los frescos y lo que vence son el caso de uso de precio dinámico** más citado (SONDA, Hanshow Lumina Aqua, Pricer mermas). En farmacia, el equivalente es el vencimiento de lotes.
+7. **Venta en escalera:** primero datos, después reglas, después optimización (Competera vende los datos aparte).
+8. **Emparejar productos es parte del producto:** Competera lo garantiza por contrato y Wiser combina trabajo automático y manual.
 
 ---
 
@@ -249,8 +313,8 @@ Hipótesis a validar, armadas cruzando el benchmarking con los módulos 1–4. *
 | Segmento GT | Dolor probable | Quién lo resuelve afuera | Quién está ya en GT | Señal a validar en entrevista | Lado de entrada sugerido |
 |---|---|---|---|---|---|
 | **Supermercado mediano** (cadenas regionales, no Walmart) | Diferencias góndola–caja, horas de etiquetado en promociones, mermas de frescos | Vusion/SONDA, Pricer/Hasar | RGIS (auditoría), SUNMI (hardware) | % de discrepancia, cambios/semana, reclamos Diaco | **Servicio** (auditoría) → ESL por sección (frescos) |
-| **Cadena de farmacias** (Galeno, Batres, Cruz Verde–Meykos) | Precio por sucursal, promociones de laboratorio, vencimientos | Price Lab (margen +28% en Bolivia), Huawei/XWeb | Nadie visible | ¿Quién fija precios? ¿Cuántos cambios? ¿Cuánto pierden por vencimiento? | **SaaS de pricing / conector por cadena**; ESL después |
-| **Mascotas y agroveterinarias** | Muchos SKU importados con precio ligado al tipo de cambio y competencia online | Price Lab (SOS Veterinaria) | Nadie visible | Frecuencia de cambio de costos, peso del e-commerce | **SaaS** (monitoreo de competencia + reglas) |
+| **Cadena de farmacias** (Galeno, Batres, Cruz Verde–Meykos) | Precio por sucursal, promociones de laboratorio, vencimientos | Price Lab (margen +28% en Bolivia), Huawei/XWeb | No vimos a nadie (búsqueda no exhaustiva) | ¿Quién fija precios? ¿Cuántos cambios? ¿Cuánto pierden por vencimiento? | **SaaS de pricing / conector por cadena**; ESL después |
+| **Mascotas y agroveterinarias** | Muchos SKU importados con precio ligado al tipo de cambio y competencia en línea | Price Lab (SOS Veterinaria), Omnia, Competera | No vimos a nadie (búsqueda no exhaustiva) | Frecuencia de cambio de costos, peso del e-commerce, cuántos competidores publican precio | **SaaS** (monitoreo + reglas) |
 | **Electrónica y electrodomésticos** | Guerra de precios y temporadas (Black Friday) | Price Lab (+40% ventas) | **Price Lab (probable)** | Confirmar si Distelsa/Max y Unicomer usan Price Lab en GT | Evitar de frente; como mucho ESL en tienda |
 | **Ferreterías y materiales** | Precios atados al acero, cemento y tipo de cambio; catálogo grande | Hanshow (Leroy Merlin), Price Lab | **Price Lab (Novex, probable)** | Cambios por semana, cómo actualizan hoy | Por validar; posible nicho de ESL en mayoreo |
 | **Conveniencia / tiendas de gasolinera** | Muchas tiendas pequeñas, poco personal, cambios centralizados | Vusion (Walmart Express), Price Lab (Repsol) | SUNMI (POS) | Número de tiendas, POS que usan | ESL barato vía SUNMI + gestión central |
@@ -263,7 +327,49 @@ Hipótesis a validar, armadas cruzando el benchmarking con los módulos 1–4. *
 
 ---
 
-## 9. Pendientes de verificación
+## 9. Guía para el desarrollo propio
+
+Es **propuesta nuestra (C)** a partir del benchmarking, no validada con clientes. Supone entrar por software, que **sigue en debate** (D7).
+
+### Escalera de producto
+
+| Nivel | Qué entrega | Datos del cliente | Referencia | Pasar al siguiente cuando |
+|---|---|---|---|---|
+| 0 · Diagnóstico | Comparación de precios de 200–500 productos clave contra competidores | Lista de productos con código | Wiser (comparación gratis), SONDA | El cliente reconoce diferencias que le cuestan |
+| 1 · Monitoreo | Panel y alertas diarias | Catálogo (nombre, marca, categoría, GTIN u otro código) | Competera Data, Wiser | El cliente cambia precios usando las alertas |
+| 2 · Reglas | Precio sugerido con explicación, piso, techo y margen mínimo; aprobación humana | + costos e inventario | Omnia | Hay 3+ meses de ventas limpias |
+| 3 · Elasticidad | Estimación del efecto de cada cambio en las ventas | + ventas por producto, 3+ meses (24 para modelos complejos) | Competera, Price Lab | Se puede medir contra un grupo de control |
+| 4 · Ejecución | Envío del precio a POS, tienda en línea o ESL | Integración | Competera (ERP/POS), socio ESL | — |
+
+### Qué construir primero
+1. **Emparejamiento de productos** con revisión humana. Medir su precisión desde el día uno.
+2. **Recolección de precios** de pocos competidores de una sola categoría.
+3. **Reglas explicables** con historial de quién aprobó qué.
+4. **Importación simple** (CSV o Excel) antes que integraciones con ERP.
+5. **Medición del resultado:** línea base antes del piloto e indicadores acordados.
+
+### Preguntas que deciden si es viable (antes de programar)
+- ¿Los competidores del segmento **publican precios en línea** en Guatemala? Si no, el scraping no alcanza y habría que recoger precios en tienda.
+- ¿El cliente tiene **códigos de producto y ventas exportables**?
+- ¿Cuánto pagaría al mes? Omnia cobra desde €399 a una tienda en línea europea; es una referencia, **no** un precio para Guatemala.
+- ¿Es legal recoger esos datos (términos de cada sitio, protección de datos)? Si algún día se combinan datos de varios clientes, revisar también competencia.
+
+### Dónde podríamos diferenciarnos (hipótesis a probar)
+El objetivo (D7) es generar más valor que los competidores actuales, así que copiar la escalera no basta. Ninguna de estas ideas está validada, y no verificamos que Price Lab u otros no las ofrezcan ya.
+
+| Idea | Observación que la motiva | Cómo probarla |
+|---|---|---|
+| Precios recogidos **en tienda** además de en línea | Falta saber cuánto se publica en línea en GT (V10) | Comparar 100 productos en línea y en góndola |
+| Producto y soporte en español, adaptado a POS locales | Omnia no tiene sitio en español; los otros dos no nombran clientes en GT | Preguntar en entrevistas qué POS usan y qué soporte esperan |
+| Reglas por **tipo de cambio y costo de importación** | Dolor supuesto en mascotas y ferretería | Medir cuántas veces cambió el costo en 6 meses |
+| Plan accesible para cadenas medianas | El perfil ideal de Competera es de US$500 M+ | Probar disposición a pagar en entrevistas |
+
+### Lo que no conviene copiar al inicio
+Motores de red neuronal, retail media, vigilancia de precio mínimo para marcas (otro cliente y otro producto) y hardware propio.
+
+---
+
+## 10. Pendientes de verificación
 
 | # | Qué verificar | Cómo |
 |---|---|---|
@@ -276,10 +382,32 @@ Hipótesis a validar, armadas cruzando el benchmarking con los módulos 1–4. *
 | V7 | Contenido de la hoja de Google de la sesión | Pasar los datos a este archivo |
 | V8 | Origen y años marcados con (C) | Revisar páginas "about" e informes anuales |
 | V9 | Quién pone las etiquetas en las implementaciones de Price Lab (¿aliado?, ¿qué marca?) y cómo cobra esa parte | Preguntar a Vania Rivero en la llamada |
+| V10 | Qué competidores publican precios en línea en GT, por categoría | Revisar sitios de 3–5 cadenas por segmento |
+| V11 | Si Wiser, Omnia o Competera tienen clientes en Guatemala o Centroamérica | Preguntar a cada empresa |
+| V12 | Si el diagnóstico de SONDA se cobra, y cuánto | Preguntar a SONDA |
+
+---
+
+## 11. Validación de lo entregado en conversación (2026-12-05)
+
+| Lo que se dijo | Veredicto | Corrección |
+|---|---|---|
+| Las 7 empresas combinan precios de competidores con ventas históricas del cliente | **Exagerado** | De las tres revisadas, solo Competera lo documenta con claridad. Omnia usa ventas para medir resultados; Wiser solo menciona cruzarlas |
+| Competera: Ucrania | **Incompleto** | El sitio muestra oficinas en EEUU, Reino Unido y Singapur; el origen ucraniano queda como (B) |
+| Omnia: monitoreo, elasticidad y precio dinámico | **Parcial** | Monitoreo y reglas confirmados; la elasticidad solo se menciona, sin detalle |
+| Wiser: sobre todo inteligencia de precios | **Acertado** | Además vende a marcas y vigila precio mínimo. El scraping, antes "probable", queda confirmado |
+| Estas empresas apuntan a cadenas medianas y grandes | **Parcial** | Competera sí; Omnia tiene plan para negocios pequeños desde €399 al mes |
+
+Revisión de coherencia del documento: se corrigieron la afirmación de que mascotas y ferretería solo las atendía Price Lab, dos conclusiones demasiado fuertes sobre hardware contra SaaS y el dato no confirmado de que el diagnóstico es cobrable. Las filas de las 9 empresas anteriores **no se reverificaron** en sus sitios.
 
 ---
 
 ## Fuentes
+
+**Leídas el 2026-12-05**
+- [Wiser · Inicio](https://www.wiser.com/), [About](https://www.wiser.com/about-wiser/), [Price Intelligence](https://www.wiser.com/products/price-execution/), [Marcas](https://www.wiser.com/solutions/ecommerce-brands/), [Minoristas](https://www.wiser.com/solutions/retailers/)
+- [Omnia · Precios](https://www.omniaretail.com/pricing), [About](https://www.omniaretail.com/about-us), [Monitoreo](https://www.omniaretail.com/price-monitoring-software), [Precio dinámico](https://www.omniaretail.com/dynamic-pricing-software), [Minoristas](https://www.omniaretail.com/solutions/retailers)
+- [Competera · Inicio](https://competera.ai/), [Plataforma](https://competera.ai/products/pricing-platform), [Precios e implementación](https://competera.ai/products/pricing-platform/pricing), [Datos de competidores](https://competera.ai/products/competitive-data), [About](https://competera.ai/company/about-us), [Casos](https://competera.ai/resources/case-studies)
 
 **Leídas el 2026-12-02**
 - [Hanshow · Company](https://www.hanshow.com/en/company)

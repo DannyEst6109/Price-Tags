@@ -10,7 +10,7 @@
 | [03-simulacion.md](03-simulacion.md) | Escenarios base, favorable, desfavorable y farmacia, con resultados |
 | [04-lluvia-de-ideas.md](04-lluvia-de-ideas.md) | Ideas, priorización y pruebas para las tres mejores |
 | [05-sesion-3-benchmarking.md](05-sesion-3-benchmarking.md) | Agenda de la sesión 3 (benchmarking) y propuesta para sesiones 4–5 |
-| [06-sesion-4-benchmarking.md](06-sesion-4-benchmarking.md) | Benchmarking de 9 empresas (GT e internacional): 8 tipos de empresa, fichas, alcance por categoría, hardware vs SaaS e insumos para la sesión 5 |
+| [06-sesion-4-benchmarking.md](06-sesion-4-benchmarking.md) | Benchmarking de 12 empresas (GT e internacional): 8 tipos de empresa, fichas, alcance por categoría, hardware vs SaaS, insumos para la sesión 5 y guía para el desarrollo propio |
 | [modelo.js](modelo.js) | Modelo de cálculo (fuente única de los números) |
 | simulador.src.html → simulador.html | Página del simulador; `python3 construir.py` la regenera |
 

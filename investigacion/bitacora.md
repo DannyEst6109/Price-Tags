@@ -1,6 +1,6 @@
 # Bitácora — Inteligencia comercial para pricing en Guatemala
 
-Registro breve. Cada entrada nueva va arriba en su sección con fecha. Detalle en los módulos 01–06.
+Registro breve. Cada entrada nueva va arriba en su sección con fecha. Detalle en los módulos 01–06. El benchmarking vive en `06-sesion-4-benchmarking.md`.
 
 ## Tema y pregunta central
 - **Tema (desde 2026-12-02):** vender **inteligencia comercial para pricing** en Guatemala. Las etiquetas electrónicas (ESL) pasan a ser una de las dos puertas de entrada, no el producto. Ver D7.
@@ -26,6 +26,7 @@ Registro breve. Cada entrada nueva va arriba en su sección con fecha. Detalle e
 | F11 | Webs de Vusion, Hanshow, Pricer, Hasar Perú, Price Lab, RGIS GT, SUNMI GT (leídas 2026-12-02) | Oferta, verticales, casos y escala de cada empresa | Alta en oferta; cifras autodeclaradas |
 | F12 | Folleto SONDA "Góndola Conectada" (Vusion) | Modelo de integrador: diagnóstico → piloto 1–3 tiendas → despliegue → operación; caso "Walmart de México y Centroamérica" | Alta (documento de la empresa) |
 | F13 | Tabulado, Mediabanco (sep-2026) | Huawei + XWeb, sin clientes ni cifras | Baja-media |
+| F14 | Webs de Wiser, Omnia Retail y Competera (leídas 2026-12-05) | Productos, datos que piden, cobro, casos | Alta en oferta; cifras autodeclaradas |
 
 ## Hallazgos
 - **H1** (2026-11-25): Ninguna cadena guatemalteca anuncia ESL; Walmart México sí (Vusion). **Respaldo** F0, F2.
@@ -39,8 +40,11 @@ Registro breve. Cada entrada nueva va arriba en su sección con fecha. Detalle e
 - **H9** (2026-12-02): En GT nadie vende ESL con software de pricing. SUNMI vende hardware (e-paper, AP para 10 mil etiquetas, nube); RGIS **no vende etiquetas** ni software de pricing (sesión 4); su web solo anuncia mano de obra de instalación, sin marca ni proyectos. Son canal/socio, no competidores directos. **Respaldo** F11; corrige H5 (verificado).
 - **H10**: La industria tiene 8 tipos de empresa (fabricante, fabricante "tienda conectada", fabricante POS, integrador TI, distribuidor POS, servicios en tienda, SaaS de pricing, POS/ERP y retail media). Ver `06-sesion-4-benchmarking.md`. **Análisis** F11–F13.
 - **H11** (corregida 2026-12-02): Price Lab **empezó por software**, desde el problema de los cambios de precio (lo dice su CEO). No vende etiquetas, pero sus casos de éxito las incluyen. **Hipótesis sin evidencia:** un aliado instala etiquetas conectadas a su plataforma en cada implementación. Dice operar en 11 países. Casos: +28% margen (farmacia Bolivia), +40% ventas (electrodomésticos). Lista de clientes con nombres que operan en GT (Distelsa, Max, Unicomer, Novex). **Respaldo** F5, F11; presencia en GT **por verificar**.
-- **H12**: Los mediadores venden ESL colgados de una relación previa (TI: SONDA; fiscal/POS: Hasar con Pricer; RGIS tiene la relación de inventarios pero hoy no vende etiquetas) y empiezan con un diagnóstico pagado. **Respaldo** F11, F12.
+- **H12**: Los mediadores venden ESL colgados de una relación previa (TI: SONDA; fiscal/POS: Hasar con Pricer; RGIS tiene la relación de inventarios pero hoy no vende etiquetas) y empiezan con un diagnóstico (no confirmado que se cobre; corregido 2026-12-05). **Respaldo** F11, F12.
 - **H13**: El argumento que cierra la venta afuera es margen, ventas, exactitud y retail media, no horas de etiquetado. Coincide con H4. **Respaldo** F11, F12.
+- **H14** (2026-12-05): El software de pricing tiene tres niveles (inteligencia de mercado, reglas, elasticidad) y cada uno pide más datos. **Respaldo** F14.
+- **H15** (2026-12-05): Optimizar con elasticidad exige historial: Competera pide 3 meses (motor estadístico) o 24 (red neuronal), y su cliente ideal supera US$500 M de ingresos. **Respaldo** F14.
+- **H16** (2026-12-05): Omnia publica un plan desde €399/mes; el SaaS de monitoreo y reglas no es solo para grandes. **Respaldo** F14. Guía de desarrollo propuesta en `06`, sección 9 (sin validar).
 
 ## Supuestos (sin verificar)
 - S1: Supermercado mediano GT ≈ 10,000 etiquetas y US$3 M de ventas por tienda.
@@ -62,6 +66,7 @@ Registro breve. Cada entrada nueva va arriba en su sección con fecha. Detalle e
 - Q8 (2026-11-27): ¿El despliegue Vusion de Walmex incluye Walmart Centroamérica/Guatemala? (Packaging Insights lo titula así). **Avance 2026-12-02:** el folleto de SONDA (F12) titula el caso "Walmart de México y Centroamérica"; falta confirmar tiendas en GT y quién instala.
 - Q9 (2026-12-02): ¿Price Lab atiende en Guatemala a Distelsa/Max, Unicomer y Novex? Si sí, es competidor directo en pricing para electrónica y ferretería.
 - Q10: ¿Qué segmento de GT tiene más dolor medible y menos competencia: supermercado mediano, farmacia, mascotas, ferretería o conveniencia? (tema de la sesión 5)
+- Q11 (2026-12-05): ¿Qué competidores publican precios en línea en Guatemala, por segmento? Define si el monitoreo por scraping es viable.
 
 ## Escenarios
 Simulador: https://claude.ai/artifact/NpKbi34nLb2uou2ggHMRhy · modelo en `modelo.js`.
