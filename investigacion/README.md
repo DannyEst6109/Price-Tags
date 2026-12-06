@@ -9,8 +9,8 @@
 | [02-analisis.md](02-analisis.md) | Variables clave, supuestos críticos y comparación de alternativas |
 | [03-simulacion.md](03-simulacion.md) | Escenarios base, favorable, desfavorable y farmacia, con resultados |
 | [04-lluvia-de-ideas.md](04-lluvia-de-ideas.md) | Ideas, priorización y pruebas para las tres mejores |
-| [05-sesion-3-benchmarking.md](05-sesion-3-benchmarking.md) | Agenda de la sesión 3 (benchmarking) y propuesta para sesiones 4–5 |
 | [06-sesion-4-benchmarking.md](06-sesion-4-benchmarking.md) | Benchmarking de 12 empresas (GT e internacional): 8 tipos de empresa, fichas, alcance por categoría, hardware vs SaaS, insumos para la sesión 5 y guía para el desarrollo propio |
+| [07-plan-validacion.md](07-plan-validacion.md) | Plan de validación en 10 días (~17 h): reglas de decisión, plan día por día, guion de 30 min, plan B, diferenciación, revisión crítica y banco de 29 segmentos |
 | [modelo.js](modelo.js) | Modelo de cálculo (fuente única de los números) |
 | simulador.src.html → simulador.html | Página del simulador; `python3 construir.py` la regenera |
 
